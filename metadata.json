@@ -1,0 +1,6 @@
+{
+  "name": "The Internet Safety Handbook for Parents",
+  "description": "Two-guide digital parenting bundle with practical checklists and a 30-day family internet safety programme by Abdulhamid I. Sadiq.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
